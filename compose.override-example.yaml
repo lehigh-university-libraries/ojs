@@ -33,7 +33,7 @@ services:
       - "8025:8025"
 
   database-init:
-    image: ghcr.io/lehigh-university-libraries/base:3.2.2.0@sha256:2c75269db7d2b7250b8ae3872d58440c4bf3930e906ba367bbe2cbebd4a5f2be
+    image: ghcr.io/lehigh-university-libraries/base:3.2.2.0@sha256:b71f9cf1b20a8eef0c5f7f8b115ae02f93a35ed3f0202c2e1783a9ba13c86722
     restart: "no"
     networks:
       default:
@@ -55,7 +55,7 @@ services:
 
   mariadb:
     restart: unless-stopped
-    image: ghcr.io/lehigh-university-libraries/mariadb:11@sha256:2973618bede199a0891c1f85807328bf4176953426f87712d7ed8c13be3711fe
+    image: ghcr.io/lehigh-university-libraries/mariadb:11@sha256:0c21a434177b14df7a886125ff1ed7a661231ae3c4676763a2ae465283aa5297
     volumes:
       - mariadb-data:/var/lib/mysql:rw
     secrets:
